@@ -5,7 +5,7 @@ PollyGlot is a modern language translation web application that allows users to 
 The project was built to practice working with APIs, React, user input, asynchronous requests, and modern frontend development.
 
 # Demo Link
-[https://pollyglot-ai-translator-six.vercel.app/]
+https://pollyglot-ai-translator-six.vercel.app/
 
 ## ✨ Features
 
